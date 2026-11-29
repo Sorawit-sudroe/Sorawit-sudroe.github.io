@@ -1,10 +1,8 @@
 **Sorawit phayuhakrit**
 
-นิยามตาม CISSP Student Glossary
-
 # Key Clustering
 
-## นิยามตามมาตรฐาน / เอกสารอ้างอิง
+## นิยามตาม [CISSP](https://www.isc2.org/certifications/cissp/cissp-student-glossary#k)
 * ใส่คำนิยามภาษาอังกฤษของคำศัพท์ Key Clustering จากแหล่งอ้างอิง เช่น CompTIA หรือ NIST
 
 ## แปลไทย
