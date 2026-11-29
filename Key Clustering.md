@@ -6,7 +6,7 @@
 * This represents the time and effort required to break a cryptography system.
 
 ## นิยามตาม[NIST Glossary](https://csrc.nist.gov/glossary/term/work_factor)
-*An estimate of the effort or time needed by a potential perpetrator with specified expertise and resources to overcome a protective measure. 
+* An estimate of the effort or time needed by a potential perpetrator with specified expertise and resources to overcome a protective measure. 
 
 ## แปลไทย
 * gemini
