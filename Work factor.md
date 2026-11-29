@@ -1,6 +1,6 @@
 # Sorawit phayuhakrit
 
-# work factor
+# Work factor
 
 ## นิยามตาม [CISSP](https://www.isc2.org/certifications/cissp/cissp-student-glossary#w)
 * This represents the time and effort required to break a cryptography system.
